@@ -6,6 +6,7 @@ __pycache__/
 
 #env
 montra_env/
+.env
 
 # C extensions
 *.so
